@@ -6,7 +6,7 @@ This page provide's an overview of Sam's contribution to the AESD Final Project
 See <video link>
 
 The video demonstrates
-*
+* Server and log creation functionality
 
 ## Challenges
 * Adding support for the 2.2" LCD PiTFT HAT.
