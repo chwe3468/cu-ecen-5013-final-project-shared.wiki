@@ -6,8 +6,8 @@ This page provide's an overview of Sam's contribution to the AESD Final Project
 See <video link>
 
 The video demonstrates
-* Server and log creation functionality
-* LCD image display
+* Log creation/display and image creation/display when clients are connected
+* Diagram and design
 
 ## Challenges
 The hardest challenges of this project came from interfacing with the LCD screen. The physical hardware required specific configuration and interfacing which was determined through extensive research and trial/error.
