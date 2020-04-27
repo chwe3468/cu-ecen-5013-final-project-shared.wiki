@@ -3,7 +3,7 @@
 This page provide's an overview of Sam's contribution to the AESD Final Project
 
 # Video Outline
-See <video link>
+See [Demo Video](https://drive.google.com/file/d/1vRnnouWTrPxy_3cO3SjNs9QxMqHNwLRu/view?usp=sharing)
 
 The video demonstrates
 * Log creation/display and image creation/display when clients are connected
